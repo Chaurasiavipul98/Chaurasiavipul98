@@ -1,78 +1,53 @@
-# Hi there! I'm Vipul Chaurasia
+# Hi there! I'm Vipul Chaurasia 👋
 
-Aspiring Python Developer | Django Enthusiast | Full Stack Learner
+### Python Developer | Backend Architecture | Threat Intelligence
 
-I'm a passionate web developer from Ghaziabad, India, with a strong foundation in Python, Django, MySQL, and front-end technologies. I love building efficient, user-friendly web applications and continually strive to improve my development skills.
-
----
-
-## Tech Stack
-
-- **Languages**: Python, JavaScript (Basic), HTML, CSS
-- **Frameworks**: Django
-- **Databases**: MySQL
-- **Tools**: Git, VS Code, Bootstrap
+I am a Python Developer specializing in scalable backend systems, threat intelligence platforms, and distributed applications. Currently, I engineer secure web applications and automated workflows, leveraging a modern tech stack to solve complex data challenges.
 
 ---
 
-## Featured Projects
+## 🛠️ Tech Stack & Tools
+
+* **Languages:** Python, JavaScript/TypeScript
+* **Backend:** Django, REST APIs
+* **Frontend:** Next.js
+* **Databases:** MongoDB, PostgreSQL, Neo4j, MySQL
+* **DevOps & Automation:** Docker, Portainer, n8n, Git, Systemd
+* **OS & Virtualization:** Ubuntu Server, VMware (Workstation & ESXi)
+
+---
+
+## 🚀 Featured Work & Projects
+
+### ThreatFusionAI - Threat Intelligence Platform
+* Engineered a comprehensive web-based threat intelligence application.
+* Designed robust backend architecture and seamless frontend integration to handle complex security data.
+* **Tech Stack:** Python, Django, Next.js, Neo4j, PostgreSQL
+
+### Distributed Scraper Control System
+* Architected a full-stack mother system to monitor, manage, and control a fleet of Dockerized scraper scripts.
+* Built the backend and telemetry intake utilizing Django and MongoDB.
+* Designed the interactive user dashboard for real-time worker status tracking using Next.js.
+* **Tech Stack:** Django, Next.js, MongoDB, Docker
 
 ### Code Mart – Full-Stack Django Marketplace
-
-A decentralised platform where developers can sell HTML, CSS, JS, and Python code snippets with live previews.
-
-Developed dual-role system (Developer & Customer) with role-based dashboards
-
-Integrated Razorpay for secure purchases and subscriptions
-
-Built subscription-based chat, download-on-purchase, and dispute resolution features
-Tech Stack: Django, MySQL, HTML, CSS, Bootstrap, JavaScript
-
-### TechTweet – Django Social Media Web App
-A microblogging platform inspired by Twitter, allowing users to post, interact, and explore content.
-
-Implemented user authentication, tweet creation, likes, comments, and user profiles
-
-Used Django ORM with MySQL for efficient data modelling
-
-Managed code versioning and collaboration using Git
-Tech Stack: Django, MySQL, HTML, CSS, JavaScript
-
-### CookConnect – Recipe Sharing & Social Network Platform
-A hybrid web app for recipe sharing and social interactions like following, liking, and messaging.
-
-Users can post recipes with images/videos and tag ingredients or cuisines
-
-Features include bookmarks, comments, chat, trending posts, and notifications
-
-Designed to be mobile-responsive with smooth UI/UX using Bootstrap
-Tech Stack: Django, MySQL, HTML, CSS, JavaScript, Bootstrap
+* A decentralised platform where developers can sell code snippets with live previews.
+* Built subscription-based chat, download-on-purchase, and dispute resolution features integrated with Razorpay.
+* **Tech Stack:** Django, MySQL, Bootstrap, JavaScript
 
 ---
 
-## Certifications
+## 🎓 Education & Certifications
 
-- Django - IT Vedant Institute
-- Python Programming – IT Vedant Institute  
-- Core Web Development – IT Vedant Institute  
-- MySQL Course – IT Vedant Institute  
+* **Bachelor of Arts** - Manyawar Kanshiram Govt.
+* **Certifications:** Django, Python Programming, Core Web Development, MySQL (IT Vedant Institute)
 
 ---
 
-## Currently Learning
+## 📫 Let's Connect!
 
-- Django REST Framework  
-- Advanced JavaScript  
-- Deployment (Heroku, Render)
-
----
-
-## Let's connect!
-
-- Email: chaurasiavipul98@gmail.com  
-- LinkedIn: [https://www.linkedin.com/in/vipul-chaurasia]  
+* **Email:** [chaurasiavipul98@gmail.com](mailto:chaurasiavipul98@gmail.com)
+* **LinkedIn:** [https://www.linkedin.com/in/vipul-chaurasia](https://www.linkedin.com/in/vipul-chaurasia)
 
 ---
-
-*“Passionate about turning ideas into impactful web applications!”*
-
+*"Passionate about building robust solutions and tackling new architectural challenges!"*
