@@ -1,53 +1,43 @@
-# Hi there! I'm Vipul Chaurasia 👋
+## Hi there! I'm Vipul Chaurasia 👋
 
-### Python Developer | Backend Architecture | Threat Intelligence
+**Python Developer at Craw Security · Lead developer of [ThreatFusionAI](https://www.threatfusionai.com/)**
+Cyber Threat Intelligence (CTI) · OSINT · Backend & data systems
 
-I am a Python Developer specializing in scalable backend systems, threat intelligence platforms, and distributed applications. Currently, I engineer secure web applications and automated workflows, leveraging a modern tech stack to solve complex data challenges.
+I build backend and data systems for security platforms. Since June 2025 I've led development of **ThreatFusionAI**, an AI-powered threat intelligence platform, and worked on an OSINT fusion platform and a distributed malware intelligence pipeline.
 
----
+### 🚀 What I work on
 
-## 🛠️ Tech Stack & Tools
+**ThreatFusionAI — Cyber Threat Intelligence Platform** · [threatfusionai.com](https://www.threatfusionai.com/)
+- One search across file hashes, IPs, domains, URLs, CVEs, emails and phone numbers.
+- Correlation engine that links millions of malware samples to their indicators and attributes them to known threat groups by MITRE ATT&CK technique overlap, served from a Neo4j knowledge graph.
+- Dark web search: a phone number, email or username checked against billions of leaked records in seconds, on MongoDB and ClickHouse, with masked results by default.
+- Tiered REST API with per-seat API keys and rate limits, and self-serve plans through Stripe.
+- Public site and admin console moved from Django templates to Next.js: live threat map, threat feed, breach tracker and monitoring.
 
-* **Languages:** Python, JavaScript/TypeScript
-* **Backend:** Django, REST APIs
-* **Frontend:** Next.js
-* **Databases:** MongoDB, PostgreSQL, Neo4j, MySQL
-* **DevOps & Automation:** Docker, Portainer, n8n, Git, Systemd
-* **OS & Virtualization:** Ubuntu Server, VMware (Workstation & ESXi)
+**CrawOSINT — OSINT & Threat Fusion Platform**
+- Data collection module: Playwright browser automation across 20+ social platforms, a Rust-based proxy pool manager, and FastAPI endpoints with task queues.
+- Broader platform: Kafka/Redpanda streaming, STIX 2.1/TAXII 2.1 ingestion and an ML scoring gateway.
 
----
+**Scraper-Farm — Distributed Malware Intelligence Pipeline**
+- Autonomous Python workers across Linux VMs, leased tasks from a Django control plane, a multi-queue retry pipeline, and a real-time Next.js operator dashboard over WebSockets.
 
-## 🚀 Featured Work & Projects
+> Most of this work is in private company repositories.
 
-### ThreatFusionAI - Threat Intelligence Platform
-* Engineered a comprehensive web-based threat intelligence application.
-* Designed robust backend architecture and seamless frontend integration to handle complex security data.
-* **Tech Stack:** Python, Django, Next.js, Neo4j, PostgreSQL
+### 🛠️ Tech stack
 
-### Distributed Scraper Control System
-* Architected a full-stack mother system to monitor, manage, and control a fleet of Dockerized scraper scripts.
-* Built the backend and telemetry intake utilizing Django and MongoDB.
-* Designed the interactive user dashboard for real-time worker status tracking using Next.js.
-* **Tech Stack:** Django, Next.js, MongoDB, Docker
+- **Languages & frameworks:** Python, Django, Django REST Framework, FastAPI, JavaScript/TypeScript, Next.js
+- **Databases:** PostgreSQL, MongoDB, MySQL, Neo4j, ClickHouse, OpenSearch
+- **Messaging & async:** Celery, RabbitMQ, Redis, Apache Kafka / Redpanda, WebSockets
+- **DevOps:** Linux/Ubuntu, Docker, Nginx, Gunicorn, systemd, Portainer, VMware ESXi, Git
+- **Security & intelligence:** CTI, OSINT, MITRE ATT&CK, STIX 2.1 / TAXII 2.1, IOC correlation
+- **Automation:** Playwright, Selenium, n8n
 
-### Code Mart – Full-Stack Django Marketplace
-* A decentralised platform where developers can sell code snippets with live previews.
-* Built subscription-based chat, download-on-purchase, and dispute resolution features integrated with Razorpay.
-* **Tech Stack:** Django, MySQL, Bootstrap, JavaScript
+### 🎓 Education & certifications
 
----
+- Bachelor of Arts — Manyawar Kanshiram Govt. Degree College
+- Python, Django, Core Web Development and MySQL — IT Vedant Institute
 
-## 🎓 Education & Certifications
+### 📫 Let's connect
 
-* **Bachelor of Arts** - Manyawar Kanshiram Govt.
-* **Certifications:** Django, Python Programming, Core Web Development, MySQL (IT Vedant Institute)
-
----
-
-## 📫 Let's Connect!
-
-* **Email:** [chaurasiavipul98@gmail.com](mailto:chaurasiavipul98@gmail.com)
-* **LinkedIn:** [https://www.linkedin.com/in/vipul-chaurasia](https://www.linkedin.com/in/vipul-chaurasia)
-
----
-*"Passionate about building robust solutions and tackling new architectural challenges!"*
+- LinkedIn: [linkedin.com/in/vipul-chaurasia](https://www.linkedin.com/in/vipul-chaurasia/)
+- Email: chaurasiavipul98@gmail.com
