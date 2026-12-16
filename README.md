@@ -1,6 +1,6 @@
 ## Hi there! I'm Vipul Chaurasia 👋
 
-**Python Developer at Craw Security · Lead developer of [ThreatFusionAI](https://www.threatfusionai.com/)**
+**Python Developer at Craw Security · Lead developer of [ThreatFusionAI](https://www.threatfusionai.com/)**<br>
 Cyber Threat Intelligence (CTI) · OSINT · Backend & data systems
 
 I build backend and data systems for security platforms. Since June 2025 I've led development of **ThreatFusionAI**, an AI-powered threat intelligence platform, and worked on an OSINT fusion platform and a distributed malware intelligence pipeline.
